@@ -1,6 +1,6 @@
 ---
 name: "apa7-beit-berl-bibliography"
-description: "Build, check and fix APA7 reference lists and in-text citations per Beit Berl College library guidelines (Hebrew + English), and apply the formatting in Google Docs or Word."
+description: "Audit (by default, without editing) or fix APA7 citations and reference lists per Beit Berl College library guidelines (Hebrew + English): score plus prioritized fix list for a given document."
 ---
 
 # APA7 bibliography – Beit Berl College guidelines (Hebrew + English)
