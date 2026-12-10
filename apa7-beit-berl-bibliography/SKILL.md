@@ -21,7 +21,7 @@ The rules below were extracted from those pages in Dec 2026. When a case is not 
 5. Never invent missing details. Use placeholders like [שם המו"ל] and ask; accept photos of title/credits pages.
 6. Spell each name one way throughout the paper, matching the printed source.
 7. Do not change the document's font or spacing without asking; the guide does not specify line spacing.
-8. Show the drafted entries before editing the user's document.
+8. A document from the user gets an audit, not edits (see "Default mode when a document is given"). Edit only on explicit request.
 
 ## Reference list layout (reference-list/)
 - Hebrew sources in a separate block BEFORE English sources.
@@ -141,12 +141,48 @@ Italic/bold: books, edited books, web pages, conference talks, theses, journal n
 - Organization abbreviation: first time (האגודה הישראלית לטיפול באמצעות אמנויות [יה"ת], 2024), then (יה"ת, 2024).
 - Tense: Hebrew past tense (טענה, הצביעו); English past or present perfect.
 
-## Workflow
+## Default mode when a document is given: AUDIT ONLY
+When the user provides a document (file, Google Doc link, pasted text), run an audit. Do NOT edit, rewrite or re-save the document, and do not apply any fix, unless the user explicitly asks for edits after seeing the audit.
+
+Think carefully before answering. Work through the whole document first, then verify every finding before reporting it.
+
+### Audit procedure
+1. Read the entire document, including footnotes, captions and appendices. Note the paper's language (Hebrew/English) and the title style it uses (italic or bold).
+2. Build an inventory of every in-text citation: author(s), year, page, location (section/paragraph or page number), and whether it is parenthetical or narrative.
+3. Build an inventory of every reference-list entry, in its current order, and classify each by source type (book, edited book, chapter, article, web page, report, conference, thesis, Facebook, translated/republished).
+4. Cross-check both ways:
+   - Citations with no matching entry, and entries never cited.
+   - Mismatches in author spelling, year, or number of authors between the text and the list.
+   - Same author + same year without א/ב (a/b) letters.
+5. Check each entry against the template for its source type (sections above): element order, punctuation, author format, editors with "בתוך", page range, italic/bold, publisher form, DOI/URL rules, original-year notes.
+6. Check each in-text citation: format, ואחרים/et al., & vs. ו', ; between sources and their order (Hebrew first, alphabetical), page references for direct quotes, quotes of 40+ words as a block, secondary citations (כפי שצוטט אצל).
+7. Check the list as a whole: Hebrew block before English, alphabetical order, no numbering, hanging indent, fonts, direction and alignment (when the formatting is visible).
+8. Verification pass: re-read each finding against the specific rule. Drop anything you cannot tie to a rule. When something cannot be decided from the document (e.g., missing publisher, unknown source type), mark it "לבירור" (to check) instead of guessing. Never invent bibliographic details.
+
+### Scoring (0–100)
+Start each category at its maximum and deduct per issue: critical −5, medium −2, minor −1, never below 0 for the category.
+| Category | Max |
+|---|---|
+| Citation ↔ reference list match | 30 |
+| Completeness and accuracy of entries | 25 |
+| Entry formatting by source type | 20 |
+| In-text citation format | 15 |
+| List layout and ordering | 10 |
+Severity: **critical** = missing or unmatched source, wrong year or author, missing essential element. **Medium** = wrong element order or form, missing page range, wrong editor format, wrong ordering. **Minor** = punctuation, italic/bold, spacing, dash.
+Grades: 90–100 excellent, 75–89 good, 60–74 needs work, below 60 major revision.
+
+### Audit report format (in the user's language, Hebrew by default)
+1. **Summary:** total score and grade, the scores by category in a short table, and 2–3 sentences on the main problems.
+2. **Inventory:** number of in-text citations, number of list entries, and the matched/unmatched counts.
+3. **Fix list:** a table sorted by severity, then by location. Columns: # | severity | location | current text | suggested fix | rule (guide sub-page).
+4. **To check (לבירור):** details only the user can supply, phrased as questions.
+5. **What is already correct:** a short list, so the user knows what not to touch.
+6. Close by offering to apply the fixes or draft corrected entries. Do not apply anything without explicit consent.
+
+## Workflow for fixes (only on explicit request)
 1. Confirm the paper is for Beit Berl and ask for any extra course instructions.
-2. Read the document: list all in-text citations (author, year, page) and all list entries.
-3. Report mismatches and formatting errors; ask for missing details.
-4. Draft corrected entries by source type using the templates; show them.
-5. Apply edits to the document after the user agrees, then verify by searching the doc and viewing the page.
+2. Draft corrected entries by source type using the templates; show them.
+3. Apply edits to the document only after the user agrees, then verify by searching the doc and viewing the page.
 
 ## Applying edits
 Google Docs (in Chrome):
