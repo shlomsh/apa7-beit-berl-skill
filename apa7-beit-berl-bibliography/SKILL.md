@@ -1,6 +1,6 @@
 ---
 name: "apa7-beit-berl-bibliography"
-description: "Audit (by default, without editing) or fix APA7 citations and reference lists per Beit Berl College library guidelines (Hebrew + English): score plus prioritized fix list for a given document."
+description: "Audit (by default, without editing) or fix APA7 citations and reference lists per Beit Berl College library guidelines (Hebrew + English): score plus prioritized fix list for a given document. Hebrew triggers: ביבליוגרפיה, בבליוגרפיה, רשימה ביבליוגרפית, איזכורים, ציטוט, APA7 בית ברל."
 ---
 
 # APA7 bibliography – Beit Berl College guidelines (Hebrew + English)
